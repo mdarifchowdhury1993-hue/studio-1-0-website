@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mdarifchowdhury1993-hue.github.io/studio-1-0-website/sitemap.xml
