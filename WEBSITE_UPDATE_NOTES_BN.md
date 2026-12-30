@@ -13,7 +13,7 @@ This branch is separate from `main`. It has not been merged or published.
 - Added navigation links for Vision and Reviews.
 
 ## Not completed / pending source assets
-- The repository still has a temporary text wordmark. The original official logo asset has not been identified among accessible files. A generated logo concept or a logo shown inside another poster is not a substitute. Add only the exact original logo file approved by STUDIO 1.0.
+- Added the supplied STUDIO 1.0 office-logo PNG lockup at `assets/studio1-official-logo.png`, and applied it in the website header and footer. The uploaded office-logo photo was cropped only to remove surrounding empty wall margin and resized for the header; the house symbol, STUDIO 1.0 wordmark, and descriptor were not redrawn or redesigned. The original supplied source remains unchanged outside this repository.
 - The requested individual images (Before/After pairs, six package images, room/furniture renders and a development hero) have not been uploaded. The accessible archive includes many posters, infographics and presentation boards; those should not be treated as individual package photographs or verified project evidence.
 - Existing portfolio images and project names should remain unpaired unless verified against the actual project.
 
@@ -23,6 +23,6 @@ The current site is static and has no connected database or form processor. The 
 ## Checks required before publication
 - Review all displayed Bengali spelling and the published package/pricing details.
 - Replace temporary hero / development imagery with approved STUDIO 1.0 assets.
-- Add the original official logo.
+- Check the logo crop and scale on desktop and Android; replace it only if a cleaner standalone PNG is later supplied, without changing the artwork.
 - Verify GitHub Pages deployment settings and all external image URLs.
 - Test the review form on Android and desktop.
