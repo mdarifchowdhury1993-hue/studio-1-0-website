@@ -21,3 +21,18 @@
 .brand{display:flex;align-items:center;gap:0;flex:0 0 auto}
 .brand-logo-image{display:block;width:132px;height:auto;max-height:122px;object-fit:contain}
 .footer-brand .brand-logo-image{width:150px;max-height:138px}
+
+
+/* Use the original uploaded STUDIO 1.0 symbol without redrawing it.
+   Company name and descriptor remain separate live text. */
+.brand{gap:10px;align-items:center}
+.brand-logo-mark{display:block;width:42px;height:43px;object-fit:contain;flex:0 0 auto}
+.brand-copy strong{font:800 16px Manrope,sans-serif;letter-spacing:.025em;color:#fff;white-space:nowrap}
+.brand-copy small{font:8px Manrope,sans-serif;color:#c4c9cc;letter-spacing:.05em}
+.footer-brand .brand-logo-mark{width:48px;height:50px}
+@media(max-width:760px){
+ .brand-logo-mark{width:34px;height:35px}
+ .brand-copy strong{font-size:14px}
+ .brand-copy small{font-size:7px;letter-spacing:.02em}
+ .footer-brand .brand-logo-mark{width:40px;height:42px}
+}
