@@ -9,6 +9,6 @@ A responsive static website for STUDIO 1.0 — Architectural & Interior Solution
 4. GitHub will provide the public website URL after deployment.
 
 ## Before public launch
-- Replace temporary architectural photography with STUDIO 1.0's own project photographs.
-- Add the original official STUDIO 1.0 logo asset (the current header uses a temporary text wordmark).
-- Review all Bengali copy and contact details.
+- The supplied STUDIO 1.0 office-logo PNG lockup is included in `assets/studio1-official-logo.png` and used in the header/footer on the preview branch. Its artwork is not redesigned.
+- Replace temporary architectural photography with STUDIO 1.0's own verified project photographs or clearly labelled concept imagery.
+- Review all Bengali copy, pricing, package details and contact information before launch.
