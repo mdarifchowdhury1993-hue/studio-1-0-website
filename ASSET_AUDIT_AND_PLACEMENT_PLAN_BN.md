@@ -82,3 +82,16 @@ Earlier discussion also identified material subtypes and related ranges includin
 3. Keep material names and technical terms accurate; do not invent product brands, grades, prices or performance claims.
 4. Verify all legacy and newly restored image paths before committing.
 5. Preserve all current page content and assets; do not publish or merge to production without explicit approval.
+
+
+## 7. Materials image source verification — 31 December 2026
+
+A second targeted Library search was completed for the 12 existing material categories and their common terms (MDF, particle board, plywood, HPL, PVC/WPC, acrylic, veneer, melamine, edging, hardware, flooring, glass, lighting and blinds).
+
+- The matching Library results available in this search were composite design posters, kitchen brochures, storyboards and promotional graphics.
+- The storyboard images include a few small close-up references of cabinet hardware, board edges and board stacks, but they are embedded inside a multi-panel storyboard and are not individually supplied material photographs.
+- The kitchen brochure/transformational graphics contain finish swatches and accessory thumbnails inside a composite layout. They are not suitable as verified, standalone product photos for each of the 12 entries.
+- The premium service/rate catalogue DOCX was inspected at the embedded-media level. Its seven embedded images are brand header/footer graphics and small generic service icons, not the requested list-wise material photographs. The matching PDF likewise does not provide individual material product photos.
+- The repository's known asset-bearing branches were checked for image files. The inspected branches contain only logo assets in their `assets/` folders; no standalone material-photo set was found.
+
+**Decision:** no material images have been added to `materials.html` in this pass, because none of the located assets could be verified as the original matching material photos. The 12 entries and their layout remain untouched. Do not fill these slots with stock images, AI-generated substitutes, unrelated room renders or crops from composite posters. Resume placement only when the original individual material images are available and can be matched confidently.
