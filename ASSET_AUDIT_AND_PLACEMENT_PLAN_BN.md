@@ -55,14 +55,30 @@ Every image/video must retain its original source filename, intended category, p
 
 No playable video asset or embedded video was found in the current repository pages. Storyboard and script-poster images are planning references only. Add a video player only after an actual video file or a confirmed public video URL is located and its intended page/category is known.
 
-## 5. Unresolved item: “Meridian Sister”
+## 5. Materials List — corrected scope
 
-The exact phrase “Meridian Sister” was not found in the current repository files or the targeted prior-context search. Do not rename, remove, or recreate this section based on a guess. Its exact spelling, intended purpose and assets remain to be confirmed from the original source/page.
+The user meant the existing **Materials List**, not “Meridian Sister”. Preserve the Materials List exactly as it was: same material names, order, categories and layout. Do not rename, reorder, redesign, merge, remove or replace its entries. The requested work is to restore/add the corresponding list-wise images so each image appears beside its matching material entry.
+
+The current `materials.html` has 12 numbered entries and currently contains no image elements in the material cards. The visible sequence is:
+1. MDF Board
+2. Particle Board
+3. Plywood
+4. HPL & Decorative Laminate
+5. PVC & WPC Board
+6. Acrylic, Veneer & Melamine
+7. Board Edging & Profiles
+8. Furniture Hardware
+9. Flooring & Wall Surfaces
+10. Glass, Mirror & Smart Surfaces
+11. Lighting & Ceiling Accessories
+12. Blinds & Soft Finishes
+
+Earlier discussion also identified material subtypes and related ranges including MDF, HDF, HMR, HDHMR, plywood, marine plywood, particle board, PVC, WPC, HPL, acrylic, PET, UV, melamine, veneer, charcoal board/panel, PVC louvers, hinges, drawer channels, soft-close systems, lift-up systems, smart-bed hardware, TV lifts, pull-out baskets, tandem boxes, sliding systems, wardrobe accessories, ceiling, wall panels, flooring, glass, aluminium profiles and lighting. Treat these as prior discussed material scope, not permission to add/reorder entries in the existing 12-item Materials List.
 
 ## 6. Next implementation checks
 
-1. Recover/locate the actual standalone room images and playable videos from the user's project materials.
-2. Verify every legacy Google Sites portfolio image and map it to its correct project and category.
-3. Check whether the Library composite graphics have separate original source images.
-4. Confirm the exact “Meridian Sister” section name and its intended content.
-5. Only then add media and any new section to this preview branch. Preserve all current page content and assets; do not publish or merge to production without explicit approval.
+1. Locate the original list-wise material images in the user's project materials; do not substitute generic stock imagery or unrelated room renders.
+2. Match each original image to the exact existing material entry, preserving names, order, categories and layout.
+3. Keep material names and technical terms accurate; do not invent product brands, grades, prices or performance claims.
+4. Verify all legacy and newly restored image paths before committing.
+5. Preserve all current page content and assets; do not publish or merge to production without explicit approval.
