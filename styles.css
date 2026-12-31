@@ -36,3 +36,9 @@
  .brand-copy small{font-size:7px;letter-spacing:.02em}
  .footer-brand .brand-logo-mark{width:40px;height:42px}
 }
+
+/* Clearer display of the existing official STUDIO 1.0 PNG mark */
+.brand-logo-mark{width:58px;height:58px}
+.footer-brand .brand-logo-mark{width:62px;height:62px}
+.package-image{display:block;width:100%;height:190px;object-fit:cover;margin:0 0 18px;background:#e8e5df}
+@media(max-width:760px){.brand-logo-mark{width:46px;height:46px}.footer-brand .brand-logo-mark{width:50px;height:50px}.package-image{height:210px}}
