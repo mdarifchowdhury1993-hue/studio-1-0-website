@@ -116,3 +116,14 @@
  .header .brand-copy small{font-size:8px}
  .footer-brand .brand-logo-mark{width:54px;height:54px;min-width:54px}
 }
+
+/* Direct contact shortcuts in the homepage hero */
+.hero-contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-contact-link{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid #ffffff70;border-radius:3px;color:#fff;background:#10182066;font:600 12px Manrope,sans-serif;transition:background .2s,border-color .2s,transform .2s}
+.hero-contact-link:hover{background:#ffffff20;border-color:#fff;transform:translateY(-2px)}
+.hero-contact-link svg{width:19px;height:19px;flex:none}
+.hero-contact-link.whatsapp svg{color:#42d477}
+.hero-contact-link.call svg{color:#f4f1eb}
+.hero-contact-link.email svg{color:#fff}
+.contact-card>a[aria-label^="ইমেইল"]{overflow-wrap:anywhere}
+@media(max-width:760px){.hero-contact-actions{gap:8px;margin-top:20px}.hero-contact-link{padding:9px 11px;font-size:11px}.hero-contact-link svg{width:18px;height:18px}}
