@@ -127,3 +127,11 @@
 .hero-contact-link.email svg{color:#fff}
 .contact-card>a[aria-label^="ইমেইল"]{overflow-wrap:anywhere}
 @media(max-width:760px){.hero-contact-actions{gap:8px;margin-top:20px}.hero-contact-link{padding:9px 11px;font-size:11px}.hero-contact-link svg{width:18px;height:18px}}
+
+/* Four core STUDIO 1.0 pathways */
+.hero-pillars{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 25px;max-width:650px}
+.hero-pillars a{display:flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid rgba(255,255,255,.34);color:#f4f1eb;text-decoration:none;transition:background .2s,border-color .2s}
+.hero-pillars a:hover,.hero-pillars a:focus-visible{background:rgba(255,255,255,.12);border-color:var(--accent)}
+.hero-pillars span{font:700 11px Manrope,sans-serif;letter-spacing:.12em}
+.hero-pillars small{font:500 12px "Hind Siliguri",sans-serif;color:#d7dcdf}
+@media(max-width:560px){.hero-pillars{gap:7px}.hero-pillars a{padding:8px 10px;gap:6px}.hero-pillars span{font-size:10px}}
