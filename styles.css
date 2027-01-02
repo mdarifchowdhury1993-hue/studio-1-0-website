@@ -135,3 +135,19 @@
 .hero-pillars span{font:700 11px Manrope,sans-serif;letter-spacing:.12em}
 .hero-pillars small{font:500 12px "Hind Siliguri",sans-serif;color:#d7dcdf}
 @media(max-width:560px){.hero-pillars{gap:7px}.hero-pillars a{padding:8px 10px;gap:6px}.hero-pillars span{font-size:10px}}
+
+/* Project-type design packages: distinct architectural visuals and coordinated scope */
+.project-design-grid{align-items:stretch}
+.project-design-grid article{overflow:hidden;display:flex;flex-direction:column}
+.project-design-grid img{height:190px}
+.project-design-copy{padding:0 15px 16px}
+.project-design-type{display:block;margin-top:14px;color:#8a6e4e;font:700 10px Manrope,sans-serif;letter-spacing:.12em}
+.project-design-copy h4{margin:6px 0 8px}
+.project-design-copy p{margin:0 0 10px}
+.project-design-copy ul{margin:0;padding-left:17px;color:#59636a;font-size:11px;line-height:1.7}
+.project-design-copy li{margin:4px 0}
+.project-design-scope{margin-top:16px;padding:18px;background:#e7e2d9;border-left:3px solid #9b7950;color:#303a40}
+.project-design-scope strong{font-size:14px}
+.project-design-scope p{font-size:12px;line-height:1.8;margin:7px 0 0}
+.project-design-scope .project-design-note{color:#626b70;font-size:11px}
+@media(max-width:760px){.project-design-grid img{height:155px}}
