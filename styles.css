@@ -151,3 +151,5 @@
 .project-design-scope p{font-size:12px;line-height:1.8;margin:7px 0 0}
 .project-design-scope .project-design-note{color:#626b70;font-size:11px}
 @media(max-width:760px){.project-design-grid img{height:155px}}
+
+img + .image-load-fallback,.image-load-fallback:not(.package-visual-note){display:flex!important;align-items:center;justify-content:center;box-sizing:border-box;overflow:hidden;padding:14px;background:#f0ede7;border:1px dashed #b9ad9c;color:#665b4c;text-align:center;font:500 13px/1.5 'Hind Siliguri',sans-serif;}
