@@ -74,3 +74,18 @@
 #development .feature-image{min-height:510px;background-image:linear-gradient(0deg,#10182080,transparent 55%),url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=88");background-position:center;background-size:cover}
 #development .image-caption{max-width:80%;line-height:1.5}
 @media(max-width:760px){#development .feature-image{height:320px;min-height:320px}}
+
+/* Smart furniture showcase */
+.smart-solutions{background:#f2efe9;color:#202a30}
+.smart-solutions .section-head h2{color:#202a30}
+.smart-solutions .section-head>p{color:#667078}
+.smart-solution-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.smart-solution-card{display:grid;grid-template-columns:42% 1fr;background:#fff;border:1px solid #e3ded5;min-width:0}
+.smart-solution-card img{width:100%;height:100%;min-height:230px;object-fit:cover}
+.smart-solution-card>div{padding:22px}
+.smart-solution-card span{font:600 10px Manrope,sans-serif;letter-spacing:.1em;color:#9b7950}
+.smart-solution-card h3{font-size:19px;color:#202a30;margin:10px 0}
+.smart-solution-card p{font-size:13px;line-height:1.8;color:#667078;margin:0}
+.smart-solution-note{font-size:12px;line-height:1.7;color:#737b7f;margin-top:22px}
+@media(max-width:760px){.smart-solution-grid{grid-template-columns:1fr}.smart-solution-card{grid-template-columns:38% 1fr}.smart-solution-card img{min-height:190px}.smart-solution-card>div{padding:16px}.smart-solution-card h3{font-size:16px}}
+@media(max-width:460px){.smart-solution-card{grid-template-columns:1fr}.smart-solution-card img{height:180px;min-height:180px}}
