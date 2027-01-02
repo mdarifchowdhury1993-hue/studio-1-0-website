@@ -24,3 +24,22 @@ reviewForm?.addEventListener('submit',(event)=>{
  const win=window.open(url,'_blank','noopener,noreferrer');
  if(!win && status) status.textContent='পপ-আপ ব্লক হয়েছে। নিচের “WhatsApp না খুললে এখানে চাপ দিন” লিংকে চাপ দিন।';
 });
+
+const handleImageLoadError=(img)=>{
+ if(!img || img.dataset.fallbackApplied==='true') return;
+ img.dataset.fallbackApplied='true';
+ const fallback=document.createElement('div');
+ fallback.className=(img.className?img.className+' ':'')+'image-load-fallback';
+ fallback.textContent=img.alt||'ছবিটি এখন লোড করা যাচ্ছে না';
+ const computed=getComputedStyle(img);
+ fallback.style.width=computed.width;
+ fallback.style.height=computed.height;
+ fallback.style.minHeight=computed.minHeight==='0px'?'120px':computed.minHeight;
+ fallback.setAttribute('role','img');
+ fallback.setAttribute('aria-label',fallback.textContent);
+ img.replaceWith(fallback);
+};
+document.querySelectorAll('img:not(.package-image)').forEach(img=>{
+ if(img.complete && img.naturalWidth===0) handleImageLoadError(img);
+ else img.addEventListener('error',()=>handleImageLoadError(img),{once:true});
+});
