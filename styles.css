@@ -47,3 +47,6 @@
 
 /* Accessible fallback when a remote package reference image cannot load */
 .package-visual-note.image-load-fallback{display:block;min-height:72px;padding:22px 14px;margin:0 0 15px;background:#f0ede7;border:1px dashed #b9ad9c;color:#665b4c;text-align:center;}
+
+/* Founder profile — portrait asset is placed only in this section. */
+.founder-profile h2{margin:0 0 5px}.founder-title{font:600 15px Manrope,sans-serif;letter-spacing:.04em;color:#806c55;margin:0 0 20px}.founder-profile>p:not(.eyebrow){max-width:760px}
