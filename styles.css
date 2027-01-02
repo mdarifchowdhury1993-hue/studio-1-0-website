@@ -69,3 +69,8 @@
 @media(max-width:980px){.workflow-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.service-thumb{height:120px}.workflow-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.workflow-card img{height:120px}.workflow-card h3{font-size:15px}}
 @media(max-width:460px){.workflow-grid{grid-template-columns:1fr}.workflow-card img{height:175px}}
+
+/* Development & Real Estate visual */
+#development .feature-image{min-height:510px;background-image:linear-gradient(0deg,#10182080,transparent 55%),url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=88");background-position:center;background-size:cover}
+#development .image-caption{max-width:80%;line-height:1.5}
+@media(max-width:760px){#development .feature-image{height:320px;min-height:320px}}
